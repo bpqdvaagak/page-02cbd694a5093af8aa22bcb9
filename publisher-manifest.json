@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "6dc6b3709c936ad8fbec73f4",
+  "owner": "bpqdvaagak",
+  "repo": "page-02cbd694a5093af8aa22bcb9",
+  "title": "免流云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "02cbd694a5093af8aa22bcb9",
+      "a": "免流云",
+      "b": "2027官方最新地址导航",
+      "entity": "免流云",
+      "brand": "免流云",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "ce4bcecb1e8839478bfc530a4de4424345292dd206709d05e15b06ae93caa2f7",
+      "content": {
+        "primary_entity": "免流云",
+        "keyword1": "免流云",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备类型挑选客户端，路由器、桌面端、移动端各有对应订阅方案。",
+          "AI_CLIENTS_TITLE": "客户端与设备匹配",
+          "AI_CLOSING_TEXT": "选好套餐，导入订阅，即刻开启加速体验。",
+          "AI_CLOSING_TITLE": "免流云加速即刻开始",
+          "AI_DESCRIPTION": "，面向海外加速场景提供多档订阅，基础版、旗舰版与团队版分别覆盖轻量浏览、全节点流媒体与多设备团队协作，按年付费更省。",
+          "AI_FEATURES_INTRO": "围绕套餐档位、设备数量与订阅周期说明免流云的实际使用方式。",
+          "AI_FEATURES_TITLE": "套餐与设备要点",
+          "AI_FEATURE_TEXT_1": "基础版 ¥15/月含 100GB 流量，支持 3 台设备同时在线，适合单人日常使用。",
+          "AI_FEATURE_TEXT_2": "旗舰版 ¥35/月含 300GB 流量，支持 5 台设备，IPLC 专线适合游戏与高清流媒体。",
+          "AI_FEATURE_TEXT_3": "团队版 ¥85/月含 1000GB 流量，支持 20 台设备同时在线，可定制企业路由。",
+          "AI_FEATURE_TITLE_1": "按流量选档",
+          "AI_FEATURE_TITLE_2": "按设备数选档",
+          "AI_FEATURE_TITLE_3": "按团队规模选档",
+          "AI_GUIDE_INTRO": "从选套餐到完成订阅导入，三步即可让免流云在常用设备上运行。",
+          "AI_GUIDE_TITLE": "免流云配置三步",
+          "AI_HERO_INTRO": "免流云为跨境访问、流媒体与游戏场景提供海外加速订阅，基础版、旗舰版、团队版覆盖个人到团队的不同规模，按年付费更划算。",
+          "AI_HERO_SUBTITLE": "多档订阅，灵活适配设备",
+          "AI_HIGHLIGHT_1": "三档套餐可选",
+          "AI_HIGHLIGHT_2": "按设备数灵活订阅",
+          "AI_HIGHLIGHT_3": "年付更省费用",
+          "AI_PLANS_INTRO": "对比基础版 ¥15/月、旗舰版 ¥35/月与团队版 ¥85/月的流量、设备数与线路差异，按需选择。",
+          "AI_PLANS_TITLE": "免流云套餐对比",
+          "AI_STEP_TEXT_1": "根据每月流量需求与同时在线设备数，在基础版、旗舰版、团队版之间选定一档。",
+          "AI_STEP_TEXT_2": "确认设备系统与客户端支持情况，查阅对应平台的订阅导入要求。",
+          "AI_STEP_TEXT_3": "依照客户端文档完成订阅链接导入，检查节点连接状态即可开始使用。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "核对适配要求",
+          "AI_STEP_TITLE_3": "导入订阅配置",
+          "AI_VISUAL_TITLE": "免流云多设备加速",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_QUESTION_1": "基础版和旗舰版的流量差多少？",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB，旗舰版每月 300GB，团队版每月 1000GB。流量需求大或常在多设备上使用，建议选旗舰版及以上。",
+          "AI_FAQ_QUESTION_2": "一个订阅能同时登几台设备？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备同时在线，旗舰版 5 台，团队版 20 台。超出数量时新设备可能无法连接，可升级套餐。",
+          "AI_FAQ_QUESTION_3": "年付比月付便宜多少？",
+          "AI_FAQ_ANSWER_3": "基础版月付 ¥15、年付 ¥150；旗舰版月付 ¥35、年付 ¥350；团队版月付 ¥85、年付 ¥850。按年付可节省两个月左右费用。",
+          "AI_FAQ_QUESTION_4": "旗舰版的 IPLC 专线有什么作用？",
+          "AI_FAQ_ANSWER_4": "旗舰版含 IPLC 专线游戏加速优化，面向对延迟和稳定性要求较高的游戏与实时应用场景，路由相对普通节点更稳定。",
+          "AI_FAQ_QUESTION_5": "订阅怎么导入到客户端？",
+          "AI_FAQ_ANSWER_5": "先按设备选择对应客户端并安装，再依客户端文档导入订阅链接或订阅信息，完成后即可连接使用。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "fineface.cn",
+    "host": "fineface.cn"
+  },
+  "file_hashes": {
+    "index.html": "555edc553aa88438f77429c884ce3deb414327ffe850a7069fd6a81a3663de08",
+    "sitemap.xml": "5d1edb19349f6abcc587b6171e2d4d111b12c433d3a058accd85aaf2b7f3506f",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "e1c4315c60f60ac0618ba0602cc791ae56765854cd03a02f74659684240beb1c",
+    "robots.txt": "5e0ecbbf32c0b800df1677202fe87e22958c9cc29b6331b101a89533cc13be0a",
+    "9c77fdba28297e9bece432bbedcc2252.txt": "2c04deb07f75a13d730c7ddc208f3e6d28522730fbbdf45ac494a60b574f4fc2"
+  },
+  "revision": "8ca0ac753e211c1d5935381218a76b30186c3eff9c1e5403039573731545903f"
+}
